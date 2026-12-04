@@ -45,10 +45,10 @@ git clone https://github.com/JiadaoZ22/JDgentLAB.git /home/jiadao/JDgentLAB
 cd /home/jiadao/JDgentLAB
 ```
 
-`VibeCoder_Kilo/kilo-source` submodule pointed to a deleted commit (`eea5267...`). Workaround: clone the branch tip manually.
+`VibeCoder-Kilo/kilo-source` submodule pointed to a deleted commit (`eea5267...`). Workaround: clone the branch tip manually.
 
 ```bash
-cd /home/jiadao/JDgentLAB/VibeCoder_Kilo
+cd /home/jiadao/JDgentLAB/VibeCoder-Kilo
 rm -rf kilo-source
 git clone --branch fix/qdrant-check-compatibility --single-branch \
   https://github.com/JiadaoZ22/kilocode.git kilo-source
@@ -59,7 +59,7 @@ git clone --branch fix/qdrant-check-compatibility --single-branch \
 Native module postinstall scripts fail because `build-essential` cannot be installed (Ubuntu repo timeouts). Use `--ignore-scripts`:
 
 ```bash
-cd /home/jiadao/JDgentLAB/VibeCoder_Kilo/kilo-source
+cd /home/jiadao/JDgentLAB/VibeCoder-Kilo/kilo-source
 export PATH="$HOME/.bun/bin:$PATH"
 bun install --ignore-scripts
 ```
@@ -88,7 +88,7 @@ patchelf --version   # 0.18.0
 Rebuild Kilo:
 
 ```bash
-cd /home/jiadao/JDgentLAB/VibeCoder_Kilo/kilo-source
+cd /home/jiadao/JDgentLAB/VibeCoder-Kilo/kilo-source
 export PATH="$HOME/.bun/bin:$PATH"
 bun run --cwd packages/opencode script/build.ts --single --skip-install
 ```
@@ -124,8 +124,8 @@ Expected output:
 
 ```bash
 mkdir -p ~/.config/kilo ~/.local/share/kilo
-cp /home/jiadao/JDgentLAB/VibeCoder_Kilo/Config/opencode.json ~/.config/kilo/opencode.json
-cp /home/jiadao/JDgentLAB/VibeCoder_Kilo/Config/auth.json    ~/.local/share/kilo/auth.json
+cp /home/jiadao/JDgentLAB/VibeCoder-Kilo/Config/opencode.json ~/.config/kilo/opencode.json
+cp /home/jiadao/JDgentLAB/VibeCoder-Kilo/Config/auth.json    ~/.local/share/kilo/auth.json
 ```
 
 ### 3.2 Fill API Keys
@@ -167,7 +167,7 @@ Also confirm:
 If `~/.config/kilo/opencode.json` accidentally has the source path prepended to line 1, e.g.:
 
 ```text
-/home/jiadao/JDgentLAB/VibeCoder_Kilo/Config/opencode.json{
+/home/jiadao/JDgentLAB/VibeCoder-Kilo/Config/opencode.json{
   ...
 }
 ```
@@ -346,7 +346,7 @@ To disable indexing globally, set in `~/.config/kilo/opencode.json`:
    Previously `bun install --ignore-scripts` skipped native module compilation. With compilers available, dependencies were reinstalled normally:
 
    ```bash
-   cd /home/jiadao/JDgentLAB/VibeCoder_Kilo/kilo-source
+   cd /home/jiadao/JDgentLAB/VibeCoder-Kilo/kilo-source
    export PATH="$HOME/.bun/bin:$PATH"
    rm -rf node_modules packages/*/node_modules
    bun install
@@ -355,7 +355,7 @@ To disable indexing globally, set in `~/.config/kilo/opencode.json`:
 4. **Rebuilt the Kilo CLI binary from source.**
 
    ```bash
-   cd /home/jiadao/JDgentLAB/VibeCoder_Kilo/kilo-source
+   cd /home/jiadao/JDgentLAB/VibeCoder-Kilo/kilo-source
    export PATH="$HOME/.bun/bin:$PATH"
    bun run --cwd packages/opencode script/build.ts --single --skip-install
    ```

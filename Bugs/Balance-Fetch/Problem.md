@@ -1,7 +1,7 @@
 # Intermittent "Error fetching balance: Unknown certificate verification error … ({"error":"Unauthorized"})"
 
 **Product:** Kilo Code CLI (local build)
-**Source tree:** `/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source`
+**Source tree:** `/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source`
 **Observed in build:** `0.0.0-fix-qdrant-check-compatibility-202608190324`
 **Date:** 2026-08-19
 **Status:** ✅ Cosmetic fix shipped 2026-08-20 (see "Fix" below). Root cause remains environmental: proxy interference + benign token-refresh 401.

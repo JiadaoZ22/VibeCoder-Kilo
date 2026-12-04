@@ -2,7 +2,7 @@
 
 **Product:** Kilo Code CLI (local build)
 **Version:** 7.4.22 / binary `0.0.0-fix-qdrant-check-compatibility-202608170357`
-**Source tree:** `/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source` (branch `fix/qdrant-check-compatibility`, merged upstream v7.4.22)
+**Source tree:** `/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source` (branch `fix/qdrant-check-compatibility`, merged upstream v7.4.22)
 **Platform:** Linux x64
 **Date:** 2026-08-18
 **Verdict:** Not a code bug — a **configuration/authentication precondition** that is not communicated in the TUI.

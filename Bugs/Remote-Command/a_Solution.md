@@ -1,7 +1,7 @@
 # Fix: `/remote` is now visible and explains its Kilo-account precondition
 
 **Product:** Kilo Code CLI (local build)
-**Source tree:** `/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source`
+**Source tree:** `/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source`
 **Branch:** `fix/qdrant-check-compatibility`
 **Build date:** 2026-08-18
 

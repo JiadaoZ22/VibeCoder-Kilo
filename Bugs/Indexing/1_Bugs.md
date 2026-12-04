@@ -140,7 +140,7 @@ Set the top-level `indexing.embeddingBatchSize` option to `10` in your Kilo conf
 
 ### Build & install (already done)
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source
 PATH="$HOME/.bun/bin:$PATH" bun run --cwd packages/opencode script/build.ts --single --skip-install
 
 cp packages/opencode/dist/@kilocode/cli-linux-x64/bin/kilo /tmp/kilo.new
@@ -322,7 +322,7 @@ This is expected behavior when using Ark embeddings; it is not a deadlock. The c
 
 ## Build & Install
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source
 PATH="$HOME/.bun/bin:$PATH" bun run --cwd packages/opencode script/build.ts --single --skip-install
 
 cp packages/opencode/dist/@kilocode/cli-linux-x64/bin/kilo /tmp/kilo.new
@@ -348,7 +348,7 @@ kilo --version
 
 ### Build Commands
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source
 PATH="$HOME/.bun/bin:$PATH" bun run --cwd packages/opencode script/build.ts --single --skip-install
 ```
 
@@ -359,7 +359,7 @@ Build output version: `public-7.3.42_private-0.0.0`
 cp ~/.npm-global/lib/node_modules/@kilocode/cli/bin/.kilo \
    ~/.npm-global/lib/node_modules/@kilocode/cli/bin/.kilo.before-compaction-fix
 
-cp /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/opencode/dist/@kilocode/cli-linux-x64/bin/kilo \
+cp /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/opencode/dist/@kilocode/cli-linux-x64/bin/kilo \
    ~/.npm-global/lib/node_modules/@kilocode/cli/bin/.kilo
 
 chmod +x ~/.npm-global/lib/node_modules/@kilocode/cli/bin/.kilo
@@ -383,8 +383,8 @@ Script: `Bugs/IDX/benchmark-compaction.ts`
 
 Run with:
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/opencode
-PATH="$HOME/.bun/bin:$PATH" bun /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/Bugs/IDX/benchmark-compaction.ts
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/opencode
+PATH="$HOME/.bun/bin:$PATH" bun /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/Bugs/IDX/benchmark-compaction.ts
 ```
 
 ### Notes
@@ -429,7 +429,7 @@ The real-code speedup is lower than the ideal 3× because of session/Effect over
 
 ### Run It Yourself
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/opencode
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/opencode
 PATH="$HOME/.bun/bin:$PATH" bun test test/kilocode/session-compaction-chunks-benchmark.test.ts
 ```
 
@@ -500,19 +500,19 @@ The batched-concurrent chunk summarization fix (3 chunks at a time) remains in p
 
 ### Typecheck
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/kilo-indexing
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/kilo-indexing
 bun run typecheck        # clean
 
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/opencode
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/opencode
 bun run typecheck        # clean
 ```
 
 ### Tests
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/kilo-indexing
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/kilo-indexing
 bun test                 # 429 pass, 9 skip, 0 fail
 
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/opencode
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/opencode
 bun test test/kilocode/session-compaction-chunks.test.ts test/kilocode/session-compaction-chunks-benchmark.test.ts
 # 8 pass, 0 fail
 ```
@@ -523,7 +523,7 @@ bun test test/kilocode/session-compaction-chunks.test.ts test/kilocode/session-c
 
 ### Build & Install
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source
 bun run --cwd packages/opencode script/build.ts --single --skip-install
 
 cp ~/.npm-global/lib/node_modules/@kilocode/cli/bin/.kilo \

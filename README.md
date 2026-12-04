@@ -405,7 +405,7 @@ If you have a Midea internal `msk-` API key, you can route Kilo through a small 
 
 3. Start the proxy:
    ```bash
-   python /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/Config/midea-proxy.py
+   python /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/Config/midea-proxy.py
    ```
 
 4. In Kilo, switch model:
@@ -471,7 +471,7 @@ Now every prompt routes through Midea AIMP. To go back to Ark:
 The proxy must stay running while Kilo is active. The simplest background option:
 
 ```bash
-nohup python /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/Config/midea-proxy.py > /tmp/midea-proxy.log 2>&1 &
+nohup python /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/Config/midea-proxy.py > /tmp/midea-proxy.log 2>&1 &
 disown
 ```
 

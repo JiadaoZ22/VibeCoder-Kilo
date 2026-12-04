@@ -162,7 +162,7 @@ export MIDEA_FORCE_MODEL="volcengine-glm-5.3"
 ### 3. Start the proxy
 
 ```bash
-python /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/Config/midea-proxy.py
+python /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/Config/midea-proxy.py
 ```
 
 You should see:
@@ -291,7 +291,7 @@ The proxy must stay alive while Kilo runs. Quick options:
 **Option A — `nohup` / disown:**
 
 ```bash
-nohup python /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/Config/midea-proxy.py > /tmp/midea-proxy.log 2>&1 &
+nohup python /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/Config/midea-proxy.py > /tmp/midea-proxy.log 2>&1 &
 disown
 ```
 
@@ -305,7 +305,7 @@ pkill -f midea-proxy.py
 
 ```bash
 tmux new -s midea-proxy
-python /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/Config/midea-proxy.py
+python /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/Config/midea-proxy.py
 # detach with Ctrl-B then D
 ```
 
@@ -322,7 +322,7 @@ After=network.target
 Type=simple
 Environment="MIDEA_MSK_API_KEY=msk-..."
 Environment="MIDEA_AIGC_USER=your_4a_account"
-ExecStart=/usr/bin/python3 /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/Config/midea-proxy.py
+ExecStart=/usr/bin/python3 /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/Config/midea-proxy.py
 Restart=on-failure
 
 [Install]
@@ -470,7 +470,7 @@ A ready-to-use template is included in this repo:
 
 ```bash
 mkdir -p ~/.kilocode
-cp /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/Config/kiloindexignore ~/.kilocode/.kiloindexignore
+cp /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/Config/kiloindexignore ~/.kilocode/.kiloindexignore
 ```
 
 Create or edit `~/.kilocode/.kiloindexignore`:

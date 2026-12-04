@@ -1,7 +1,7 @@
 # New build loses previous sessions/cache; doubao-search MCP fails
 
 **Product:** Kilo Code CLI (local build)
-**Source tree:** `/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source`
+**Source tree:** `/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source`
 **Observed in build:** `0.0.0-dev-zoujd-mainline-202608200243` (first build after the branch rename)
 **Date:** 2026-08-20
 **Status:** ✅ Fixed 2026-08-20 — data migration + uv mirror config; no source change needed.

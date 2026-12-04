@@ -96,7 +96,7 @@ cp /home/<wsl_user>/.config/kilo/opencode.json /mnt/c/Users/<YourUser>/.kilocode
 cp /home/<wsl_user>/.config/kilo/opencode.json /mnt/c/Users/<YourUser>/.kilo/opencode.json
 cp /home/<wsl_user>/.local/share/kilo/auth.json /mnt/c/Users/<YourUser>/.local/share/kilo/auth.json
 
-cp /home/<wsl_user>/JDgentLAB/VibeCoder_Kilo/Config/kiloindexignore /mnt/c/Users/<YourUser>/.kilo/.kiloindexignore
+cp /home/<wsl_user>/JDgentLAB/VibeCoder-Kilo/Config/kiloindexignore /mnt/c/Users/<YourUser>/.kilo/.kiloindexignore
 ```
 
 Replace `<YourUser>` and `<wsl_user>` with your actual Windows and WSL usernames.
@@ -254,7 +254,7 @@ In each project you want to index, create `.kilo/kilo.json`:
 Example for this repo:
 
 ```text
-C:\Users\Jiadao\OneDrive\2_ProjBackup\JDgent\VibeCoder_Kilo
+C:\Users\Jiadao\OneDrive\2_ProjBackup\JDgent\VibeCoder-Kilo
 ├── .kilo
 │   └── kilo.json
 ├── Config
@@ -417,7 +417,7 @@ Expected:
 Then test in a project directory:
 
 ```powershell
-cd C:\Users\Jiadao\OneDrive\2_ProjBackup\JDgent\VibeCoder_Kilo
+cd C:\Users\Jiadao\OneDrive\2_ProjBackup\JDgent\VibeCoder-Kilo
 kilo
 ```
 
@@ -604,7 +604,7 @@ Reload the profile:
 | Global ignores | `C:\Users\<YourUser>\.kilo\.kiloindexignore` |
 | Project IDX | `<Project>\.kilo\kilo.json` |
 | Logs | `C:\Users\<YourUser>\.local\share\kilo\log\` |
-| Project root (this guide) | `C:\Users\Jiadao\OneDrive\2_ProjBackup\JDgent\VibeCoder_Kilo` |
+| Project root (this guide) | `C:\Users\Jiadao\OneDrive\2_ProjBackup\JDgent\VibeCoder-Kilo` |
 
 ---
 

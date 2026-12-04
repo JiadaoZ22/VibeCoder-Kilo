@@ -32,7 +32,7 @@ Local Ark/Doubao indexing patches are preserved:
    - `packages/opencode/src/kilocode/kilo-commands.tsx`
 4. **Restored `.kiloindexignore` support** after upstream refactored `load-ignore.ts` to use a new `IgnoreMatcher` interface.
 5. **Committed and pushed** the submodule branch.
-6. **Updated the parent repo submodule pointer** and pushed `VibeCoder_Kilo/main`.
+6. **Updated the parent repo submodule pointer** and pushed `VibeCoder-Kilo/main`.
 7. **Built** the binary:
    ```bash
    cd kilo-source

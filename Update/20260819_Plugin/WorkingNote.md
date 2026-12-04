@@ -48,7 +48,7 @@ Guidance already written and reusable verbatim as skill body text:
 | Default model | `ark/ark-code-latest`; small model `ark/doubao-seed-2.0-mini` |
 | Permissions | `bash: allow`, `read: *: allow`, `*: *: allow` (wide open — a plugin/skill will not be blocked by permission prompts) |
 | MCP already configured | `doubao-search` (local, uvx). Note: its API key is a placeholder `<AGENT_PLAN_API_KEY>`, so live web search via that MCP currently fails — worked around with `webfetch` |
-| Kilo source checkout | `VibeCoder_Kilo/kilo-source/` — available for reading the plugin/skill APIs |
+| Kilo source checkout | `VibeCoder-Kilo/kilo-source/` — available for reading the plugin/skill APIs |
 
 ## 4. Mechanism check — does each packaging option actually work?
 

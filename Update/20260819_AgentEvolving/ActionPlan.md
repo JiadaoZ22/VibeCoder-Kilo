@@ -80,7 +80,7 @@ For each project that should evolve (start with this repo):
 
 ```bash
 source ~/.evolve-skill.env
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo
 ~/.local/share/evolve-venv/bin/python -m evolve_cli init --connector trae --runtime-root "$PWD"
 ~/.local/share/evolve-venv/bin/python -m evolve_cli status   # expect capability_synced: true
 ```

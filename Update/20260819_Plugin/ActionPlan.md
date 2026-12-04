@@ -39,7 +39,7 @@ Write a throwaway logging-only plugin and confirm both hooks run in the installe
 
 **Abort/adjust criterion:** if `experimental.chat.system.transform` is missing in the installed build, fall back to appending a synthetic part in `chat.message`, or to the `AGENTS.md` + skill-only route (Working Note §4.6).
 
-References in the local checkout: `VibeCoder_Kilo/kilo-source/packages/plugin/src/index.ts:222` (Hooks), `:234` (`chat.message`), `:291` (`experimental.chat.system.transform`), `:247` (`chat.params`), `:266`/`:274` (`tool.execute.before/after`).
+References in the local checkout: `VibeCoder-Kilo/kilo-source/packages/plugin/src/index.ts:222` (Hooks), `:234` (`chat.message`), `:291` (`experimental.chat.system.transform`), `:247` (`chat.params`), `:266`/`:274` (`tool.execute.before/after`).
 
 ## Step 2 — Write the skill (pure markdown, useful standalone)
 
@@ -91,7 +91,7 @@ Body = condensed from existing sources (reference them by absolute path, do not 
 ## Step 8 — Document
 
 - Append outcomes + measured costs to `WorkingNote.md`.
-- If a Kilo-side patch was needed, log it under `VibeCoder_Kilo/Bugs/`.
+- If a Kilo-side patch was needed, log it under `VibeCoder-Kilo/Bugs/`.
 - Update `0_Skills_MCP/General/Claude_SubAgent.md` (version history) to note that Step 5b is now partly automated, and how to invoke it.
 
 ## Rollback

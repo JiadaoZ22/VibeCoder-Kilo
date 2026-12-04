@@ -18,7 +18,7 @@ If you ever need to revert to the stock binary:
 cp ~/.npm-global/lib/node_modules/@kilocode/cli/bin/.kilo.backup \
    ~/.npm-global/lib/node_modules/@kilocode/cli/bin/.kilo
 ```
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source                                                                                
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source                                                                                
 bun install   # or npm install if bun is available                                                                                                  
 bun run build # or check package scripts for the CLI build 
 ---
@@ -389,7 +389,7 @@ Expected output:
 Validation already run:
 
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/kilo-indexing
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/kilo-indexing
 PATH="$HOME/.bun/bin:$PATH" bun test test/kilocode/indexing/service-factory.test.ts
 PATH="$HOME/.bun/bin:$PATH" bun run typecheck
 ```
@@ -611,7 +611,7 @@ Check these in order:
 If the patched binary must be rebuilt again, run:
 
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source
 PATH="$HOME/.bun/bin:$PATH" bun run --cwd packages/opencode script/build.ts --single --skip-install
 cp packages/opencode/dist/@kilocode/cli-linux-x64/bin/kilo \
   ~/.npm-global/lib/node_modules/@kilocode/cli/bin/.kilo.new
@@ -688,7 +688,7 @@ Effect: if Ark/OpenAI-compatible embeddings stall, the batch fails after 120 sec
 Targeted tests passed:
 
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/kilo-indexing
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/kilo-indexing
 PATH="$HOME/.bun/bin:$PATH" bun test \
   test/kilocode/indexing/embedders/openai-compatible.test.ts \
   test/kilocode/indexing/embedders/openai.test.ts \
@@ -707,10 +707,10 @@ Result:
 Typechecks passed:
 
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/kilo-indexing
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/kilo-indexing
 PATH="$HOME/.bun/bin:$PATH" bun run typecheck
 
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/opencode
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/opencode
 PATH="$HOME/.bun/bin:$PATH" bun run typecheck
 ```
 
@@ -840,22 +840,22 @@ Effect: if initialization fails (for any reason), the worker is reset to a clean
 Typechecks passed:
 
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/kilo-indexing
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/kilo-indexing
 PATH="$HOME/.bun/bin:$PATH" bun run typecheck
 
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/opencode
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/opencode
 PATH="$HOME/.bun/bin:$PATH" bun run typecheck
 ```
 
 Targeted tests passed:
 
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/kilo-indexing
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/kilo-indexing
 PATH="$HOME/.bun/bin:$PATH" bun test \
   test/kilocode/indexing/processors/scanner.test.ts \
   test/kilocode/indexing/service-factory.test.ts
 
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/opencode
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/opencode
 PATH="$HOME/.bun/bin:$PATH" bun test \
   test/kilocode/indexing-worker.test.ts \
   test/kilocode/indexing-startup.test.ts \
@@ -872,7 +872,7 @@ Result: all tests passed.
 Build command used:
 
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source
 PATH="$HOME/.bun/bin:$PATH" bun run --cwd packages/opencode script/build.ts --single --skip-install
 ```
 
@@ -1028,7 +1028,7 @@ This makes the scanner pass at most 10 items per batch, which also satisfies the
 Targeted tests passed:
 
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/kilo-indexing
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/kilo-indexing
 PATH="$HOME/.bun/bin:$PATH" bun test \
   test/kilocode/indexing/embedders/openai-compatible.test.ts \
   test/kilocode/indexing/embedders/openai-compatible-rate-limit.test.ts \
@@ -1046,7 +1046,7 @@ Result:
 Typecheck passed:
 
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/kilo-indexing
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/kilo-indexing
 PATH="$HOME/.bun/bin:$PATH" bun run typecheck
 ```
 
@@ -1055,7 +1055,7 @@ PATH="$HOME/.bun/bin:$PATH" bun run typecheck
 Because the running Kilo binary was still open, the old process was stopped first, then the build ran and the binary was replaced atomically:
 
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source
 PATH="$HOME/.bun/bin:$PATH" bun run --cwd packages/opencode script/build.ts --single --skip-install
 
 cp packages/opencode/dist/@kilocode/cli-linux-x64/bin/kilo /tmp/kilo.new
@@ -1149,7 +1149,7 @@ The existing LanceDB index was built with documents embedded **without** the que
 ### Build & Install
 
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source
 PATH="$HOME/.bun/bin:$PATH" bun run --cwd packages/opencode script/build.ts --single --skip-install
 
 cp packages/opencode/dist/@kilocode/cli-linux-x64/bin/kilo /tmp/kilo.new
@@ -1265,7 +1265,7 @@ All `kv.get(...)` calls now work because `kv` is the real `KV` context, and comm
 ### Build & Install
 
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source
 PATH="$HOME/.bun/bin:$PATH" bun run --cwd packages/opencode script/build.ts --single --skip-install
 
 cp packages/opencode/dist/@kilocode/cli-linux-x64/bin/kilo /tmp/kilo.new
@@ -1474,7 +1474,7 @@ Effect: the scanner no longer walks into `Data/`, `runs/`, `checkpoints/`, or ot
 ### Build & Install
 
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source
 PATH="$HOME/.bun/bin:$PATH" bun run --cwd packages/opencode script/build.ts --single --skip-install
 
 cp packages/opencode/dist/@kilocode/cli-linux-x64/bin/kilo /tmp/kilo.new
@@ -1579,7 +1579,7 @@ for (let i = 0; i < chunks.length; i += CONCURRENCY) {
 
 ### Validation
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/opencode
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/opencode
 PATH="$HOME/.bun/bin:$PATH" bun run typecheck
 # Result: clean
 ```
@@ -1596,7 +1596,7 @@ This is expected behavior with Ark embeddings, not a deadlock. The counter will 
 
 ### Build & Install
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source
 PATH="$HOME/.bun/bin:$PATH" bun run --cwd packages/opencode script/build.ts --single --skip-install
 
 cp packages/opencode/dist/@kilocode/cli-linux-x64/bin/kilo /tmp/kilo.new
@@ -1622,7 +1622,7 @@ kilo --version
 
 ### Build
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source
 PATH="$HOME/.bun/bin:$PATH" bun run --cwd packages/opencode script/build.ts --single --skip-install
 ```
 
@@ -1642,7 +1642,7 @@ The previously running Kilo process (PID 2243128) was holding the installed bina
 cp ~/.npm-global/lib/node_modules/@kilocode/cli/bin/.kilo \
    ~/.npm-global/lib/node_modules/@kilocode/cli/bin/.kilo.before-compaction-fix
 
-cp /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/opencode/dist/@kilocode/cli-linux-x64/bin/kilo \
+cp /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/opencode/dist/@kilocode/cli-linux-x64/bin/kilo \
    ~/.npm-global/lib/node_modules/@kilocode/cli/bin/.kilo
 
 chmod +x ~/.npm-global/lib/node_modules/@kilocode/cli/bin/.kilo
@@ -1674,8 +1674,8 @@ Speedup: 2.93×
 Run it yourself:
 
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/opencode
-PATH="$HOME/.bun/bin:$PATH" bun /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/Bugs/IDX/benchmark-compaction.ts
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/opencode
+PATH="$HOME/.bun/bin:$PATH" bun /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/Bugs/IDX/benchmark-compaction.ts
 ```
 
 ### Interpretation
@@ -1725,7 +1725,7 @@ The real-code path includes session DB operations, Effect runtime overhead, and 
 
 ### Run It Yourself
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/opencode
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/opencode
 PATH="$HOME/.bun/bin:$PATH" bun test test/kilocode/session-compaction-chunks-benchmark.test.ts
 ```
 
@@ -1803,19 +1803,19 @@ This allows up to 3 recursive reductions to run concurrently.
 ### Validation
 Typecheck:
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/kilo-indexing
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/kilo-indexing
 bun run typecheck        # clean
 
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/opencode
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/opencode
 bun run typecheck        # clean
 ```
 
 Tests:
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/kilo-indexing
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/kilo-indexing
 bun test                 # 429 pass, 9 skip, 0 fail
 
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source/packages/opencode
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source/packages/opencode
 bun test test/kilocode/session-compaction-chunks.test.ts test/kilocode/session-compaction-chunks-benchmark.test.ts
 # 8 pass, 0 fail
 ```
@@ -1826,7 +1826,7 @@ Benchmarks:
 
 ### Build & Install
 ```bash
-cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source
+cd /media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source
 bun run --cwd packages/opencode script/build.ts --single --skip-install
 
 cp ~/.npm-global/lib/node_modules/@kilocode/cli/bin/.kilo \

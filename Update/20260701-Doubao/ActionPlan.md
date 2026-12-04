@@ -25,7 +25,7 @@ All secrets (API keys, MCP endpoint tokens) are kept out of this guide. You will
 All configuration changes apply to the project-level file:
 
 ```text
-/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/Config/opencode.json
+/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/Config/opencode.json
 ```
 
 > **Do not commit secrets.** This file is local to your workspace. Insert API keys and MCP tokens manually before running Kilo.

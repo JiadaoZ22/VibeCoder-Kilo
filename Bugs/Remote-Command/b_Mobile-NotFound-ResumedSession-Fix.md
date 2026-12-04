@@ -1,7 +1,7 @@
 # Fix: mobile app shows "not found" when opening a desktop `/remote` session
 
 **Product:** Kilo Code CLI (local build)
-**Source tree:** `/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo/kilo-source`
+**Source tree:** `/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo/kilo-source`
 **Branch:** `fix/qdrant-check-compatibility`
 **Fixed in build:** `0.0.0-fix-qdrant-check-compatibility-202608190324`
 **Date:** 2026-08-19

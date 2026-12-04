@@ -20,7 +20,7 @@ On the reporter's machine, the bug manifests in any submodule under these parent
 - `/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/`
 
 Confirmed affected submodules:
-- `VibeCoder_Kilo`
+- `VibeCoder-Kilo`
 - `MyResearchReading`
 - `Brain/FreeSurfer`
 - `proj_PaperReplication` (not yet used with Kilo, but will trigger the same bug)
@@ -30,7 +30,7 @@ Confirmed affected submodules:
 
 1. Create or enter a Git submodule working directory where `.git` is a file, e.g.:
    ```
-   /path/to/parent/VibeCoder_Kilo/.git   ← file containing "gitdir: ../.git/modules/VibeCoder_Kilo"
+   /path/to/parent/VibeCoder-Kilo/.git   ← file containing "gitdir: ../.git/modules/VibeCoder-Kilo"
    ```
 2. Run `kilo` inside the submodule directory and start a session.
 3. Exit Kilo.
@@ -45,7 +45,7 @@ In `~/.local/share/kilo/kilo.db`, the `project` table records:
 
 | project `id` | stored `worktree` | actual working directory | sandboxes |
 |---|---|---|---|
-| `a31cb1999225cec4110e6e56492c6ec396ab56f1` | `.../JDgentLAB/.git/modules` | `.../JDgentLAB/VibeCoder_Kilo` | `[".../VibeCoder_Kilo"]` |
+| `a31cb1999225cec4110e6e56492c6ec396ab56f1` | `.../JDgentLAB/.git/modules` | `.../JDgentLAB/VibeCoder-Kilo` | `[".../VibeCoder-Kilo"]` |
 | `7983312a3bf2a821197f4cdd797662c9ed499fd7` | `.../JDgentLAB/.git/modules/2_KnowledgeBase` | `.../JDgentLAB/2_KnowledgeBase/MyResearchReading` | `[".../MyResearchReading"]` |
 | `e7872c4a14c01060bfd2446cee1a4455cd25cdad` | `.../Zoujd_IMI/.git/modules/f1_Code/Brain` | `.../Zoujd_IMI/f1_Code/Brain/FreeSurfer` | `[".../FreeSurfer"]` |
 
@@ -57,7 +57,7 @@ For normal (non-submodule) repos, the `worktree` is recorded correctly.
 
 ## Expected Behavior
 
-The `worktree` field should contain the actual working directory of the submodule (e.g. `.../VibeCoder_Kilo`), matching the behavior for regular repositories.
+The `worktree` field should contain the actual working directory of the submodule (e.g. `.../VibeCoder-Kilo`), matching the behavior for regular repositories.
 
 ---
 
@@ -82,16 +82,16 @@ $ kilo --version
 7.3.0
 
 $ git rev-parse --show-toplevel
-/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder_Kilo
+/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/VibeCoder-Kilo
 
 $ git rev-parse --git-dir
-/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/.git/modules/VibeCoder_Kilo
+/media/zoujd4/DATA1/Users/zoujd4/JDgentLAB/.git/modules/VibeCoder-Kilo
 
 $ cat .git
-gitdir: ../.git/modules/VibeCoder_Kilo
+gitdir: ../.git/modules/VibeCoder-Kilo
 
 $ git config --file .git/config --get core.worktree
-../../../VibeCoder_Kilo
+../../../VibeCoder-Kilo
 ```
 
 ---
@@ -178,18 +178,18 @@ A monitoring script running every 60 seconds captured the overwrite cycle:
 
 ## Personal Verification (2026-05-21)
 
-Re-tested on Kilo **7.3.1** in the actual `VibeCoder_Kilo` submodule:
+Re-tested on Kilo **7.3.1** in the actual `VibeCoder-Kilo` submodule:
 
 | Step | `worktree` in DB |
 |------|------------------|
-| Before `kilo` TUI | `.../JDgentLAB/VibeCoder_Kilo` ✅ |
+| Before `kilo` TUI | `.../JDgentLAB/VibeCoder-Kilo` ✅ |
 | After `kilo` TUI  | `.../JDgentLAB/.git/modules` ❌ |
 
 **Key finding:** `kilo debug snapshot track` (used in the original playground repro) **does NOT** trigger the overwrite in 7.3.1, but the **full `kilo` TUI startup DOES**. The bug is specifically in the TUI project-resolution path, not the snapshot/debug path.
 
 Logs confirm Kilo knows the real directory on startup:
 ```
-INFO service=project directory=/media/zoujd4/.../VibeCoder_Kilo fromDirectory
+INFO service=project directory=/media/zoujd4/.../VibeCoder-Kilo fromDirectory
 ```
 …yet the DB `worktree` column is still rewritten to the gitdir parent.
 
